@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gt-Esencia Mágica</title>
+
+    <!-- RECURSOS -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- ESTILOS -->
+    <link rel="stylesheet" href="./css/root.css">
+    <link rel="stylesheet" href="./css/pages/navbar.css">
+    <link rel="stylesheet" href="./css/pages/banner.css">
+    <link rel="stylesheet" href="./css/pages/stats.css">
+    <link rel="stylesheet" href="./css/pages/nosotros.css">
+    <link rel="stylesheet" href="./css/pages/contacto.css">
+    <link rel="stylesheet" href="./css/pages/cards.css">
+    <link rel="stylesheet" href="./css/pages/footer.css">
+    <link rel="stylesheet" href="carrousel.css">
+    
+</head>
+
+<body>
+
+    <!---------------- BANNER DE LA WEB------------ -->
+
+    <div class="banner-gt">
+        <div class="banner-gt-container">
+            <div class="banner-gt-phrase">
+                <img src="./img/componentes/Guatemala, corazón del mundo maya.png" alt="">
+            </div>
+            <div class="banner-gt-img">
+                <img src="./img/componentes/quetzal.png" alt="">
+            </div>
+        </div>
+    </div>
+    
+    <!---------------- MENU DE NAVEGACION------------ -->
+
+    <header class="header">
+        <nav class="navbar">
+
+            <!-- LOGO DE LA WEB -->
+
+            <div class="logo-link">
+                <img src="./img/componentes/mainlogo2.png" alt="">
+                <p>Gt-Esencia</p>
+            </div>
+
+            <!-- ABRIR Y CERRAR MENU -->
+
+            <input type="checkbox"  id="sidebar-active">
+            <label for="sidebar-active" class="open-sidebar-button">
+                <i class='bx bx-menu'></i>
+            </label>
+
+            <div class="links-container">
+                <label for="sidebar-active" class="close-sidebar-button">
+                    <i class='bx bx-x' ></i>
+                </label>
+
+                <!-- -------LISTAS DESPLEGABLES-----  -->
+
+                <div class="dropdown">
+                    <a href="#" class="dropdown-toggle">
+                        Destinos <i class='bx bx-chevron-down' ></i>
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-category">EXPLORA</li>
+                        <li><a href="#destinos">Tikal</a></li>
+                        <li><a href="#destinos">Lago de Atitlán</a></li>
+                        <li><a href="#destinos">Antigua</a></li>
+                        <li><a href="#destinos">Quetzaltenango (Xela)</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown">
+                    <a href="#" class="dropdown-toggle">
+                        Actividades <i class='bx bx-chevron-down' ></i>
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-category">AVENTURA</li>
+                        <li><a href="#">Senderismo y volcanes</a></li>
+                        <li><a href="#">Rafting</a></li>
+                        <li><a href="#">Ciclismo de Montañas</a></li>
+                        <li><a href="#">Cuevas y Exploración</a></li>
+
+                        <li class="dropdown-divider"></li>
+                        <li class="dropdown-category">CULTURA</li>
+                        <li><a href="#">Visitas Arqueológicas</a></li>
+                        <li><a href="#">Recorridos Coloniales</a></li>
+                        <li><a href="#">Mercados Locales</a></li>
+                        <li><a href="#">Clases de Cocina</a></li>
+                        <li><a href="#">Talleres de Tejido</a></li>
+
+                        <li class="dropdown-divider"></li>
+                        <li class="dropdown-category">NATURALEZA</li>
+                        <li><a href="#">Avistamiento de Aves</a></li>
+                        <li><a href="#">Parques Nacionales</a></li>
+                        <li><a href="#">Piscinas y Cascadas Natuarales</a></li>
+                        <li><a href="#">Relajación en Playas</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown">
+                    <a href="#" class="dropdown-toggle">
+                        Viaje <i class='bx bx-chevron-down' ></i>
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-category">ALOJAMIENTO</li>
+                        <li><a href="#">Hoteles</a></li>
+                        <li><a href="#">Hostales</a></li>
+                        <li><a href="#">Resorts</a></li>
+                        <li><a href="#">Eco-lodges</a></li>
+
+                        <li class="dropdown-divider"></li>
+                        <li class="dropdown-category">TRANSPORTE</li>
+                        <li><a href="#">Opciones de Vuelo</a></li>
+                        <li><a href="#">Buses</a></li>
+                        <li><a href="#">Shuttles Privados</a></li>
+                        <li><a href="#">Alquiler de Vehículos</a></li>
+
+                        <li class="dropdown-divider"></li>
+                        <li class="dropdown-category">GUÍAS TURÍSTICOS</li>
+                        <li><a href="#">Guías Certificados</a></li>
+                        <li><a href="#">Tours Personalizados</a></li>
+                    </ul>
+                </div>
+
+                <!-- OTROS BOTONES -->
+                <a href="#destinos" class="btn-galeria">Galería</a>
+                <a href="#contacto" class="btn-contacto">Contacto</a>
+            </div>
+        </nav>
+    </header>
+
+    <!---------------- CARROUSEL DE LA WEB------------ -->
+
+    <section class="HeroCarousel" id="carrousel">
+
+        <!-- IMAGENES DE LOS SLIDES -->
+        <div class="hc-track">
+            <article class="hc-item" data-index="0" style="--bg:url('./img/bg-carrousel/tikal.jpg')"></article>
+            <article class="hc-item" data-index="1" style="--bg:url('./img/bg-carrousel/background-atitlan.jpg')"></article>
+            <article class="hc-item" data-index="2" style="--bg:url('./img/bg-carrousel/antigua.jpg')"></article>
+            <article class="hc-item" data-index="3" style="--bg:url('./img/bg-carrousel/semuc.png')"></article>
+        </div>
+
+        <!-- CONTENIDO TEXTUAL DE LOS SLIDES -->
+
+        <div class="hc-inner">
+
+            <div class="hc-content" data-index="0">
+                <h2>EL TIKAL</h2>
+                <p>Adéntrate en la selva de Petén y maravíllate con las imponentes pirámides de una de las ciudades más poderosas del Mundo Maya. Un viaje al pasado te espera.</p>
+                <a href="#destinos" class="hc-btn">Explora Tikal</a>
+            </div>
+
+            <div class="hc-content" data-index="1">
+                <h2>LAGO DE ATITLÁN</h2>
+                <p>Sumérgete en las aguas del Lago de Atitlán, rodeado por majestuosos volcanes y pueblos indígenas que conservan sus tradiciones ancestrales. Paz y aventura en un solo lugar.</p>
+                <a href="#destinos" class="hc-btn">Visita Atitlán</a>
+            </div>
+
+            <div class="hc-content" data-index="2">
+                <h2>ANTIGUA</h2>
+                <p>Pasea por las calles empedradas de Antigua, admira su arquitectura barroca y sus coloridas fachadas. Una ciudad Patrimonio de la Humanidad que te transporta en el tiempo.</p>
+                <a href="#destinos" class="hc-btn">Recorre Antigua</a>
+            </div>
+
+            <div class="hc-content" data-index="3">
+                <h2>SEMUC CHAMPEY</h2>
+                <p>Hermosas pozas turqueza en la naturalesa.</p>
+                <a href="#destinos" class="hc-btn">Visita Semuc</a>
+            </div>
+
+            <!-- TARJETAS FLOTANTES -->
+
+            <div class="hc-card-slot is-card1"></div>
+            <div class="hc-card-slot is-card2"></div>
+
+            <!-- DOTS  -->
+
+            <div class="hc-dots">
+                <span class="hc-dot active"></span>
+                <span class="hc-dot"></span>
+                <span class="hc-dot"></span>
+                <span class="hc-dot"></span>
+            </div>
+
+            <!-- BOTONES DE NAVEGACION -->
+
+            <div class="hc-nav">
+                <button class="hc-prev"><i class='bx bx-left-arrow' ></i></button>
+                <button class="hc-next"><i class='bx bx-right-arrow' ></i></button>
+
+            </div>
+        </div>
+    </section>
+
+    <!--------------HEROS DE STATS ------------ -->
+
+    <div class="stats-strip">
+        <div class="stats-container">
+            <div class="stat"><span class="stat-num">+15</span><span class="stat-label">Actividades</span></div>
+            <div class="stat"><span class="stat-num">4</span><span class="stat-label">Regiones</span></div>
+            <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Auténtico</span></div>
+            <div class="stat"><span class="stat-num">21</span><span class="stat-label">Comunidades Mayas</span></div>
+            <div class="stat"><span class="stat-num">22</span><span class="stat-label">Departamentos</span></div>
+        </div>
+    </div>
+
+    <!------------------SECCION DE NOSOTROS------ ------------ -->
+
+    <section id="nosotros">
+
+        <h2 class="section-heading">
+            <span class="titulo-top">Conoce a Guatemala</span>
+            <span class="titulo-bottom">Esencia <span class="titulo-accent">Mágica</span></span>
+        </h2>
+
+        <div class="nosotros-panels">
+
+            <!------------ PANEL 01 - QUIENES SOMOS------- -->
+
+            <div class="panel --panel-blue" >
+                <div class="panel-bg">
+                    <img src="./img/bg-nosotros/background-info2.jpg" alt="">
+                    </div>
+                    <div class="panel-overlay"></div>
+                    <div class="panel-more">Ver más</div>
+                    <div class="panel-content">
+                        <div class="panel-hint">01 - Identidad</div>
+                        <h3 class="panel-title">Quienes Somos</h3>
+                        <div class="gold-line"></div>
+                        <p class="panel-desc">
+                            Somos un equipo apasionado de guatemaltecos dedicados a promover la belleza y riqueza cultural de nuestra nación. Creemos que Guatemala es un destino único, lleno de historia, aventura y una calidez humana incomparable. Nuestro objetivo es ser tu puente hacia experiencias auténticas y memorables.
+                        </p>
+                    </div>
+            </div>
+
+            <!------------ PANEL 02 - NUESTRA HISTORIA------- -->
+
+            <div class="panel --panel-green" >
+                <div class="panel-bg">
+                    <img src="./img/bg-nosotros/background-info4.jpg" alt="">
+                </div>
+                    <div class="panel-overlay"></div>
+                    <div class="panel-more">Ver más</div>
+                    <div class="panel-content">
+                        <div class="panel-hint">02 - Trayectoria</div>
+                        <h3 class="panel-title">Nuestra Historia</h3>
+                        <div class="gold-line"></div>
+                        <p class="panel-desc">
+                            Fundada en 2023, Guatemala Esencia Mágica nació de la visión de un grupo de viajeros y expertos en turismo que querían compartir el "Corazón del Mundo Maya" con el mundo. Desde nuestros inicios, nos hemos comprometido a ofrecer información precisa y experiencias que respeten la cultura local y promuevan el turismo sostenible.
+                        </p>
+                </div>
+            </div>
+
+            <!------------ PANEL 03 - NUESTROS OBJETIVOS ------- -->
+
+            <div class="panel --panel-orange" >
+                <div class="panel-bg">
+                    <img src="./img/bg-nosotros/dozz-j-guatemala-7699582.jpg" alt="">
+                </div>
+                    <div class="panel-overlay"></div>
+                    <div class="panel-more">Ver más</div>
+                    <div class="panel-content">
+                        <div class="panel-hint">03 - Propósito</div>
+                        <h3 class="panel-title">Nuestros Objetivos</h3>
+                        <div class="gold-line"></div>
+                        <p class="panel-desc">
+                            Buscamos ser la principal referencia en línea para la planificación de viajes a Guatemala, ofreciendo guías completas, consejos prácticos y la inspiración necesaria para cada aventura. Nos esforzamos por destacar la diversidad de nuestros destinos, desde ruinas ancestrales hasta paraísos naturales, y apoyar a las comunidades locales a través del turismo responsable.
+                        </p>
+                </div>
+            </div>
+                </div>
+    </section>
+
+    <!------------------SECCION DE DESTINOS------ ------------ -->
+
+    <section id="destinos">
+
+            <h2 class="section-heading">
+                <span class="titulo-top --destinos">Descubre los Tesoros de Guatemala</span>
+                <span class="titulo-bottom --destinos">Destinos <span class="titulo-accent">Inolvidables</span></span>
+            </h2>
+
+            <div class="destinos-grid">
+
+                <!-- -------------FLIP CARD 01 EL TIKAL------------- -->
+
+                <div class="flip-card">
+                    <div class="flip-inner">
+
+                        <div class="flip-front">
+                            <div class="front-bg">
+                                <img src="./img/bg-nosotros/background-info4.jpg" alt="">
+                                </div>
+                                <div class="panel-more">Ver mas</div>
+                                <div class="front-overlay"></div>
+                                <div class="front-content">
+                                    <div class="front-ubicacion">
+                                        <i class='bx bx-current-location' ></i>
+                                        Petén
+                                </div>
+                                <div class="front-title">El Tikal</div>
+                                <div class="gold-line"></div>
+                            </div>
+                        </div>
+
+                        <div class="flip-back back-tikal">
+                            <div class="back-top">
+                                <div class="back-hint">Petén</div>
+                                <div class="back-title">El Tikal</div>
+                                <div class="back-divider"></div>
+                                <div class="back-desc">
+                                    Un patrimonio de la humanidad, Tikal es el corazón de la civilización Maya. Sus templos y plazas, envueltos en la densa selva, ofrecen una experiencia arqueológica y natural inigualable. Ideal para amantes de la historia y la aventura.
+                                </div>
+                                <div class="back-tags">
+                                    <span class="tag">Templos Mayas</span>
+                                    <span class="tag">Biodiversidad</span>
+                                    <span class="tag">Amaneceres Hermosos</span>
+                                </div>
+                            </div>
+                            <a href="#" class="back-btn">Ver ubicación</a>
+                        </div>
+
+                    </div><!-- CARD INNER ENDS -->
+                </div><!-- CARD ENDS --> 
+
+
+                <!-- -------------FLIP CARD 02 LAGO DE ATITLAN------------- -->
+
+                <div class="flip-card">
+                    <div class="flip-inner">
+
+                        <div class="flip-front">
+                            <div class="front-bg">
+                                <img src="./img/bg-carrousel/lago de atitlan 780px.png" alt="">
+                                </div>
+                                <div class="panel-more">Ver mas</div>
+                                <div class="front-overlay"></div>
+                                <div class="front-content">
+                                    <div class="front-ubicacion">
+                                        <i class='bx bx-current-location' ></i>
+                                        Sololá
+                                </div>
+                                <div class="front-title">Lago de Atitlán</div>
+                                <div class="gold-line"></div>
+                            </div>
+                        </div>
+
+                        <div class="flip-back back-atitlan">
+                            <div class="back-top">
+                                <div class="back-hint">02 - Sololá</div>
+                                <div class="back-title">Lago de Atitlán</div>
+                                <div class="back-divider"></div>
+                                <div class="back-desc">
+                                    Rodeado por tres imponentes volcanes y pueblos mayas (como Santiago Atitlán, San Juan La Laguna y Panajachel), este lago es un oasis de tranquilidad y cultura viva. Perfecto para la relajación, la aventura y la inmersión cultural.
+                                </div>
+                                <div class="back-tags">
+                                    <span class="tag">Pueblos Indigeneas</span>
+                                    <span class="tag">Kayaking</span>
+                                    <span class="tag">Mercados Locales</span>
+                                    <span class="tag">Vistas Panóramicas</span>
+                                </div>
+                            </div>
+                            <a href="#" class="back-btn">Ver ubicación</a>
+                        </div>
+
+                    </div><!-- CARD INNER ENDS -->
+                </div><!-- CARD ENDS --> 
+
+                <!-- -------------FLIP CARD 03 ANTIGUA GUATEMALA------------- -->
+
+                <div class="flip-card">
+                    <div class="flip-inner">
+
+                        <div class="flip-front">
+                            <div class="front-bg">
+                                <img src="./img/bg-nosotros/dozz-j-guatemala-7699582.jpg" alt="">
+                                </div>
+                                <div class="panel-more">Ver mas</div>
+                                <div class="front-overlay"></div>
+                                <div class="front-content">
+                                    <div class="front-ubicacion">
+                                        <i class='bx bx-current-location' ></i>
+                                        Sacatepéquez
+                                </div>
+                                <div class="front-title">Antigua Guatemala</div>
+                                <div class="gold-line"></div>
+                            </div>
+                        </div>
+
+                        <div class="flip-back back-antigua">
+                            <div class="back-top">
+                                <div class="back-hint">03 - Sacatepéquez</div>
+                                <div class="back-title">Antigua Guatemala</div>
+                                <div class="back-divider"></div>
+                                <div class="back-desc">
+                                    La antigua capital colonial de Guatemala, famosa por su impresionante arquitectura barroca, iglesias en ruinas y calles adoquinadas. Explora sus museos, galerías de arte y disfruta de su vibrante vida nocturna y culinaria.
+                                </div>
+                                <div class="back-tags">
+                                    <span class="tag">Arco Santa Catalina</span>
+                                    <span class="tag">Cerro de la cruz</span>
+                                    <span class="tag">Iglesias Coloniales</span>
+                                    <span class="tag">Café</span>
+                                </div>
+                            </div>
+                            <a href="#" class="back-btn">Ver ubicación</a>
+                        </div>
+
+                    </div><!-- CARD INNER ENDS -->
+                </div><!-- CARD ENDS --> 
+
+                <!-- -------------FLIP CARD 04 QUETZALTENANGO XELA------------- -->
+
+                <div class="flip-card">
+                    <div class="flip-inner">
+
+                        <div class="flip-front">
+                            <div class="front-bg">
+                                <img src="./img/bg-carrousel/xela.png" alt="">
+                                </div>
+                                <div class="panel-more">Ver mas</div>
+                                <div class="front-overlay"></div>
+                                <div class="front-content">
+                                    <div class="front-ubicacion">
+                                        <i class='bx bx-current-location' ></i>
+                                        Quetzaltenango
+                                </div>
+                                <div class="front-title">Xela</div>
+                                <div class="gold-line"></div>
+                            </div>
+                        </div>
+
+                        <div class="flip-back back-xela">
+                            <div class="back-top">
+                                <div class="back-hint">04 - Quetzaltenango</div>
+                                <div class="back-title">Xela</div>
+                                <div class="back-divider"></div>
+                                <div class="back-desc">
+                                    La segunda ciudad más grande de Guatemala, conocida por su clima fresco, su arquitectura neoclásica y su vida cultural activa. Un centro ideal para explorar el altiplano occidental y aprender español.
+                                </div>
+                                <div class="back-tags">
+                                    <span class="tag">Volcán Santa María,</span>
+                                    <span class="tag">Fuentes Georginas</span>
+                                    <span class="tag">Centro Historico</span>
+                                </div>
+                            </div>
+                            <a href="#" class="back-btn">Ver ubicación</a>
+                        </div>
+
+                    </div><!-- CARD INNER ENDS -->
+                </div><!-- CARD ENDS --> 
+
+                <!-- -------------FLIP CARD 04 SEMUC CHAMPEY------------- -->
+
+                <div class="flip-card">
+                    <div class="flip-inner">
+
+                        <div class="flip-front">
+                            <div class="front-bg">
+                                <img src="./img/bg-carrousel/Samuc Champey 780px.jpg" alt="">
+                                </div>
+                                <div class="panel-more">Ver mas</div>
+                                <div class="front-overlay"></div>
+                                <div class="front-content">
+                                    <div class="front-ubicacion">
+                                        <i class='bx bx-current-location' ></i>
+                                        Alta Verapaz
+                                </div>
+                                <div class="front-title">Semuc Champey</div>
+                                <div class="gold-line"></div>
+                            </div>
+                        </div>
+
+                        <div class="flip-back back-semuc">
+                            <div class="back-top">
+                                <div class="back-hint">05 - Alta Verapaz</div>
+                                <div class="back-title">Semuc Champey</div>
+                                <div class="back-divider"></div>
+                                <div class="back-desc">
+                                    Un paraíso natural escondido, famoso por sus piscinas naturales de agua turquesa escalonadas sobre un puente de piedra caliza. Rodeado de densa vegetación, es ideal para la aventura y la desconexión.
+                                </div>
+                                <div class="back-tags">
+                                    <span class="tag">Cascadas</span>
+                                    <span class="tag">Senderimos</span>
+                                    <span class="tag">Tubing</span>
+                                    <span class="tag">Cuevas</span>
+                                </div>
+                            </div>
+                            <a href="#" class="back-btn">Ver ubicación</a>
+                        </div>
+
+                    </div><!-- CARD INNER ENDS -->
+                </div><!-- CARD ENDS --> 
+
+                <!-- -------------FLIP CARD 6 RIODULcE------------- -->
+
+                <div class="flip-card">
+                    <div class="flip-inner">
+
+                        <div class="flip-front">
+                            <div class="front-bg">
+                                <img src="./img/bg-carrousel/riodulce.jpg" alt="">
+                                </div>
+                                <div class="panel-more">Ver mas</div>
+                                <div class="front-overlay"></div>
+                                <div class="front-content">
+                                    <div class="front-ubicacion">
+                                        <i class='bx bx-current-location' ></i>
+                                        Izabal
+                                </div>
+                                <div class="front-title">Rio Dulce</div>
+                                <div class="gold-line"></div>
+                            </div>
+                        </div>
+
+                        <div class="flip-back back-riodulce">
+                            <div class="back-top">
+                                <div class="back-hint">06 - Izabal</div>
+                                <div class="back-title">Rio Dulce</div>
+                                <div class="back-divider"></div>
+                                <div class="back-desc">
+                                    Una combinación de fortaleza colonial, un impresionante cañón fluvial y una vibrante cultura garífuna. Navega por el río, relájate en aguas caribeñas y sumérgete en una experiencia única.
+                                </div>
+                                <div class="back-tags">
+                                    <span class="tag">Castillo de San Felipe</span>
+                                    <span class="tag">Cayo Quemado</span>
+                                    <span class="tag">Cultura Garífuna</span>
+                                    <span class="tag">Biotopo Chocón Machacas.</span>
+                                </div>
+                            </div>
+                            <a href="#" class="back-btn">Ver ubicación</a>
+                        </div>
+
+                    </div><!-- CARD INNER ENDS -->
+                </div><!-- CARD ENDS --> 
+
+            </div>   <!-- DESTINOS GRID ENDS -->
+
+    </section>
+
+    <!------------------SECCION DE CONTACTO------ ------------ -->
+
+    <section id="contacto">
+
+        <h2 class="section-heading">
+            <span class="titulo-top --destinos">Tienes preguntas sobre tu viaje?</span>
+            <span class="titulo-bottom --destinos">Ponte en <span class="titulo-accent">Contacto</span></span>
+        </h2>
+
+        <div class="form-wrapper">
+
+            <div class="form-left">
+                <div class="left-hint">-- Encuentranos --</div>
+                <div class="left-title">Tienes dudas sobre tu viaje? estamos aquí <br> para ayudate a <span class="titulo-accent">Explorar.</span></div>
+                <div class="left-desc">Si tienes preguntas o dudas sobre tu destino? envia un mensaje! nuestro equipo se pondrá en contacto lo más pronto posible.</div>
+                
+                <div class="left-details">
+
+                    <div class="left-details-item">
+                        <div class="detail-icon">
+                            <i class='bx bx-current-location' ></i>
+                        </div>
+                        <div class="detail content">
+                            <div class="detail-label">Ubicación</div>
+                            <div class="detail-val">7ma Calle 29-21, Zona 3, Quetzaltenango, Guatemala</div>
+                        </div>
+                    </div>
+
+                    <div class="left-details-item">
+                        <div class="detail-icon">
+                            <i class='bx bxs-envelope' ></i>
+                        </div>
+                        <div class="detail content">
+                            <div class="detail-label">Correo Electrónico</div>
+                            <div class="detail-val">info@guatemalaviajes.com</div>
+                        </div>
+                    </div>
+
+                    <div class="left-details-item">
+                        <div class="detail-icon">
+                            <i class='bx bxs-phone' ></i>
+                        </div>
+                        <div class="detail content">
+                            <div class="detail-label">Telefóno</div>
+                            <div class="detail-val">+502 6767 6767</div>
+                        </div>
+                    </div>
+
+                    <div class="left-details-item">
+                        <div class="detail-icon">
+                            <i class='bx bxs-time-five' ></i>
+                        </div>
+                        <div class="detail content">
+                            <div class="detail-label">Horario</div>
+                            <div class="detail-val">Lunes a Viernes, 9:00 AM - 5:00 PM (CST)</div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="left-media">
+                    <a href="#"><i class='bx bxl-facebook' ></i></a>
+                    <a href="#"><i class='bx bxl-instagram-alt' ></i></a>
+                    <a href="#"><i class='bx bxl-tiktok' ></i></a>
+                    <a href="#"><i class='bx bxl-twitter' ></i></a>
+                </div>
+
+                <div class="left-toggle">
+                    <img src="./img/componentes/—Pngtree—quetzal bird drawing on white_22553284.png" alt="">
+                </div>
+
+            </div><!-- FORM LEFT ENDS -->
+
+            <div class="form-right">
+                <div class="form-right-content">
+                    <div class="form-right-row">
+
+                        <div class="form-right-group">
+                            <label class="hint-input">Nombre</label>
+                            <input type="text" id="c-nombre" class="right-input" placeholder="Ingrese su nombre">
+                            <span class="error" id="err-nombre">ingrese un nombre valido!</span>
+                        </div>
+
+                        <div class="form-right-group">
+                            <label class="hint-input">Correo Electrónico</label>
+                            <input type="email" id="c-correo" class="right-input" placeholder="Ingrese su correo">
+                            <span class="error" id="err-correo">ingrese un nombre valido!</span>
+                        </div>
+                    </div>
+
+                        <div class="form-right-group">
+                            <label class="hint-input">Asunto</label>
+                            <input type="text" id="c-asunto" class="right-input" placeholder="Que preguntas tienes?">
+                        </div>
+
+                        <div class="form-right-group">
+                            <label class="hint-input">Mensaje</label>
+                            <textarea  id="c-mensaje" class="right-input" placeholder="Ingrese su mensaje aqui?"></textarea>
+                            <span class="error" id="err-mensaje">ingrese un mensaje por favor!</span>
+                        </div>
+                </div>
+
+                <button class="form-btn" onclick="enviarContacto()">Enviar mensaje</button>
+
+                <span class="form-success" id="contacto-success">Mensaje enviado con exito! nos pondremos en contacto.</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!------------------SECCION DE FOOOTER------ ------------ -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <h3>Contactos</h3>
+                <p>Dirección: 7ma Calle 29-21, Zona 3, Quetzaltenango, Guatemala</p>
+                <p>Teléfono: +502 6767/6767</p>
+                <p>Correo Electrónico: info@guatemalaviajes.com</p>
+                <p>Correo Electrónico: info@guatemalaviajes.com</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Explora más</h3>
+                <ul>
+                    <li><a href="#">Mapa del sitio</a></li>
+                    <li><a href="#">Preguntas Frecuentes</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>información Legal</h3>
+                <ul>
+                    <li><a href="#">Política de Privacidad</a></li>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                    <li><a href="#">Aviso Legal</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Conectate con nosotros</h3>
+                <div class="footer-media">
+                    <a href="#"><i class='bx bxl-facebook' ></i></a>
+                    <a href="#"><i class='bx bxl-instagram-alt' ></i></a>
+                    <a href="#"><i class='bx bxl-tiktok' ></i></a>
+                    <a href="#"><i class='bx bxl-twitter' ></i></a>
+                </div>
+
+                <div class="newsletter">
+                    <label>Conectate con nosotros para recibir las mejores ofertas </label>
+                    <div class="newsletter-inputs">
+                        <input type="email" placeholder="Ingrese su correo">
+                        <button>Sucribir</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Guatemala Esencia Mágica. Todos los derechos reservados.</p>
+            <p>Diseñado y Desarrollado con ♡ en Guatemala</p>
+        </div>
+    </footer>
+
+
+<!-- CODIGOS JAVASCRIPT -->
+<script src="./js/carrousel.js"></script>
+<script src="./js/form.js"></script>
+
+</body>
+</html>
