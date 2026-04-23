@@ -1,0 +1,54 @@
+.banner-gt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-accent);
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+}
+
+.banner-gt-container {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 40px;
+}
+
+.banner-gt-phrase {
+    width: 100%;
+}
+
+.banner-gt-phrase img {
+    width: 400px;
+    transform: translateX(-40px);
+}
+
+.banner-gt-img img{
+    width: 500px;
+    transform: translateX(100px);
+}
+
+@media screen and (max-width: 1024px) {
+    .banner-gt-img img {
+        transform: translateX(0);
+    }
+}
+
+@media screen and (max-width: 748px) {
+    .banner-gt-img img {
+        transform: translateX(-150px);
+        width: 400px;
+    }
+
+    .banner-gt-phrase img {
+        transform: translateX(-30px);
+        width: 250px;
+    }
+
+    .banner-gt {
+        height: 100px;
+    }
+}

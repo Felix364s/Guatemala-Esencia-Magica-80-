@@ -1,0 +1,186 @@
+#nosotros {
+    overflow: hidden;
+    padding: 2rem 1rem 3rem 1rem;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.titulo-top {
+    font-size: clamp(.95rem, 1vw, 1rem);
+    display: block;
+    font-weight: 400;
+    color: var(--text-dark);
+}
+
+.titulo-bottom {
+    font-size: clamp(1.8rem, 1.2vw, 1.4rem);
+    color: var(--color-primary);
+    letter-spacing: .5px;
+    margin-bottom: 24px;
+    line-height: 1.05;
+    font-weight: 600;
+}
+
+.titulo-accent {
+    color: var(--color-accent);
+}
+
+.nosotros-panels {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+    height: 600px;
+    min-width: 68px;
+    gap: 10px;
+}
+
+.panel {
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.panel:hover {
+    flex: 3.5;
+}
+
+.panel:hover .panel-bg {
+    transform: scale(1.05);
+}
+
+.panel-bg {
+    position: absolute;
+    inset: 0;
+    background-position: center;
+    background-size: cover;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.panel-bg img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+.panel-overlay {
+    position: absolute;
+    inset: 0;
+    transition: 0.3s;
+}
+
+.--panel-green .panel-overlay {
+    
+    background: linear-gradient(
+        to top,
+        rgb(3, 46, 6) 0%,
+        rgba(44, 150, 21, 0.629) 50%,
+        transparent    100% 
+    );
+}
+
+.--panel-blue .panel-overlay {
+    background: linear-gradient(
+        to top,
+        rgba(31, 78, 114, 0.46) 0%,
+        rgba(16, 36, 125, 0.663) 50%,
+        transparent    100% 
+    );
+}
+
+.--panel-orange .panel-overlay {
+    
+    background: linear-gradient(
+        to top,
+        rgba(228, 158, 61, 0.632) 0%,
+        rgba(91, 24, 27, 0.303) 50%,
+        transparent    100% 
+    );
+}
+
+.panel-more {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-accent);
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    border: 1px solid var(--color-accent);
+    padding: 4px 8px;
+    border-radius: 30px;
+    background: rgba(0,0,0, .5);
+}
+
+.panel-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 1rem;
+    overflow: hidden;
+}
+
+.panel-hint {
+    top: 1rem;
+    right: 1rem;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-accent);
+    letter-spacing: .5px;
+}
+
+.panel-title {
+    color: var(--text-light);
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+
+.gold-line {
+    width: 32px;
+    height: 2px;
+    background-color: var(--color-accent);
+    opacity: 0.7;
+}
+
+.panel-desc {
+    max-height: 0;
+    opacity: 0;
+    color: var(--text-light);
+    font-size: .88rem;
+    transition: 
+    opacity 0.3s,
+    max-height 0.4s;
+}
+
+.panel:hover .panel-desc {
+    max-height: 300px;
+    opacity: 1;
+}
+
+@media  screen and (max-width: 1024px) {
+    .nosotros-panels {
+        height: 400px;
+    }
+
+    .panel:hover .panel-overlay {
+        backdrop-filter: blur(14px);
+    }
+}
+
+@media  screen and (max-width: 1024px) {
+    .nosotros-panels {
+        height: 600px;
+        flex-direction: column;
+    }
+
+    .panel:hover .panel-overlay {
+        backdrop-filter: blur(14px);
+    }
+}

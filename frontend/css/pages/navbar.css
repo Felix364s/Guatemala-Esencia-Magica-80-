@@ -1,0 +1,218 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color: var(--bg-light);
+    border-bottom:  2px solid  rgba(0,0,0, .3);
+}
+
+.navbar {
+    display: flex;
+    align-items: centes;
+    justify-content: space-between;
+    max-width: 1200px;
+    width: 100%;
+    height: 70px;
+    padding: 0 10px;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+}
+
+.logo-link img {
+    width: 90px;
+}
+
+.logo-link p {
+    font-size: 18px;
+    color: var(--text-dark);
+}
+
+#sidebar-active {
+    display: none;
+}
+
+.open-sidebar-button, .close-sidebar-button {
+    display: none;
+}
+
+
+.links-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dropdown {
+    position: relative;
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+.dropdown-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-dark);
+    text-decoration: none;
+    margin: 0 20px;
+    transition: 0.3s;
+}
+
+.dropdown-toggle i {
+    font-size: 24px;
+}
+
+.dropdown:hover .dropdown-toggle i {
+    transform: rotate(180deg);
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 232px;
+    box-shadow: 0 0  5px 2px rgba(0,0,0, .2);
+    padding: 10px 0;
+    border-top: 2px solid var(--color-accent);
+    background-color: var(--bg-light);
+    list-style: none;
+
+    opacity: 0;
+    transform: translateY(-4px);
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 100;
+}
+
+.dropdown:hover .dropdown-menu {
+    transform: translate(0);
+    opacity: 1;
+    visibility: visible;
+}
+
+.dropdown-category {
+    font-size: 14px;
+    color: var(--color-accent);
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 0 20px;
+}
+
+.dropdown-divider {
+    width: 100%;
+    height: 2px;
+    background: rgba(0,0,0, 0.4);
+    margin: 10px 0;
+}
+
+.dropdown-menu li a {
+    display: block;
+    color: var(--text-dark);
+    font-size: 15px;
+    padding: 4px 20px 4px 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.dropdown-menu li a:hover {
+    padding-left: 26px;
+    background: rgba(0,0,0, .2);
+}
+
+
+.btn-galeria {
+    color: var(--text-dark);
+    text-decoration: none;
+    margin:  0 20px;
+    
+}
+
+.btn-contacto {
+    color: var(--text-light);
+    text-decoration: none;
+    margin:  0 20px;
+    background-color: var(--color-accent);
+    border-radius: 30px;
+    padding: 2px 12px;
+}
+
+@media screen and (max-width: 748px) {
+    .open-sidebar-button, .close-sidebar-button {
+        color: var(--text-dark);
+        display: block;
+        font-size: 34px;
+        padding: 10px;
+    }
+
+    .links-container {
+        position: fixed;
+        top: 0;
+        height: 100%;
+        width: 300px;
+        background-color: var(--bg-light);
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        
+        right: -100%;
+        opacity: 0;
+        transition: 0.3s ease;
+        box-shadow: 0 0 4px 2px rgba(0,0,0, .4);
+        z-index: 100;
+        overflow-y: auto;
+    }
+
+    #sidebar-active:checked ~ .links-container {
+        right: 0;
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .btn-galeria {
+        margin:  20px;
+    }
+    .btn-contacto {
+        margin:  20px;
+    }
+
+    .dropdown {
+        height: auto;
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .dropdown-toggle {
+        height: auto;
+        width: 100%;
+        margin: 20px;
+        padding-left: 20px;
+    }
+
+    .dropdown-menu {
+        max-height: 0;
+        width: 100%;
+        position: static;
+        box-shadow: none;
+        transform: none;
+        border-top: none;
+        border-left: 3px solid var(--color-accent);
+
+        opacity: 0;
+        visibility: hidden;
+    }
+
+
+
+    .dropdown:hover .dropdown-menu,
+    .dropdown:focus-within .dropdown-menu {
+        max-height: 650px;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+}
